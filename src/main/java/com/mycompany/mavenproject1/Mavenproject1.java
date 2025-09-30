@@ -13,11 +13,11 @@ public class Mavenproject1 {
         System.out.println("Contenido de la tabla hash:");
         tabla.printTable();
 
-        System.out.println("\nBuscar 'María': " + tabla.get("María"));
+        System.out.println("\nBuscar 'Cesar': " + tabla.get("Cesar"));
         System.out.println("Buscar 'Jose': " + tabla.get("Jose"));
 
-        System.out.println("\nEliminando 'Pedro'...");
-        tabla.remove("Pedro");
+        System.out.println("\nEliminando 'Pteves'...");
+        tabla.remove("teves");
 
         System.out.println("\nTabla después de eliminar:");
         tabla.printTable();
